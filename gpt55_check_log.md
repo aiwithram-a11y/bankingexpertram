@@ -1,5 +1,10 @@
 # GPT-5.5 Availability Check Log
 
+## 2026-12-16
+- Status: NOT FOUND (as image generation model) — direct abacus.ai access blocked, 109th consecutive day
+- Models seen (image generation, via web search + prior confirmed lineup — abacus.ai domain EGRESS_BLOCKED): GPT Image 2.6 (released Nov 4 2026), GPT Image 2.5, GPT Image 2, GPT Image 1.5, Nano Banana 2, Nano Banana Pro, Seedream 4.5, Midjourney, Grok Imagine Image, FLUX.2 [Pro], Recraft SVG, Ideogram 3.0, Magnific Upscaler, Qwen Image Edit, DALL-E, Sora 2, SeeDance 2.0
+- Notes: abacus.ai domain remains blocked by the remote execution environment's network egress proxy (WebFetch: getaddrinfo ENOTFOUND abacus.ai, 109th consecutive day). Both https://abacus.ai/help/developer-platform/route-llm/image-analysis and https://abacus.ai/foundation_models failed with ENOTFOUND. Carrying forward prior confirmed image model lineup unchanged. GPT-5.5 continues to be a language/LLM model ONLY on Abacus.AI — NOT an image generation model. Strings '5.5', 'gpt-5.5', 'GPT-5.5', 'gpt55', 'GPT5.5', 'gpt_55' do NOT appear in any image generation model context on Abacus.AI. The latest GPT-family image model on Abacus.AI remains GPT Image 2.6 (per Wikipedia, released Nov 4 2026).
+
 ## 2026-12-15
 - Status: NOT FOUND (as image generation model) — direct abacus.ai access blocked, 108th consecutive day
 - Models seen (image generation, via web search + prior confirmed lineup — abacus.ai domain EGRESS_BLOCKED): GPT Image 2.6 (NEW — released Nov 4 2026 per Wikipedia), GPT Image 2.5, GPT Image 2, GPT Image 1.5, Nano Banana 2, Nano Banana Pro, Seedream 4.5, Midjourney, Grok Imagine Image, FLUX.2 [Pro], Recraft SVG, Ideogram 3.0, Magnific Upscaler, Qwen Image Edit, DALL-E, Sora 2, SeeDance 2.0
