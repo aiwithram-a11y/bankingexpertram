@@ -544,3 +544,8 @@
 - Status: NOT FOUND (as image generation model) — inferred via web search (direct abacus.ai access blocked, 9th consecutive day)
 - Models seen (image generation, via web search of Abacus.AI Studio/ChatLLM sources): GPT Image 1.5, GPT Image 2, GPT Image 1.5 [Edit], GPT Image 2 [Edit], Nano Banana 2, Nano Banana Pro, Seedream 4.5, Midjourney, Grok Imagine Image, FLUX.2 [Pro], Hunyuan Image 3.0, Wan 2.7, Imagen 4, Recraft SVG, Ideogram 3.0, Magnific Upscaler, Qwen Image Edit
 - Notes: abacus.ai domain remains blocked by the remote execution environment's network egress proxy (curl: CONNECT tunnel 403, WebFetch: EGRESS_BLOCKED). Web search (WebSearch tool) returned indirect results from eesel.ai, studio.abacus.ai/faq, kdnuggets.com, and wikipedia.org for GPT Image. No mention of 'GPT-5.5', 'gpt-5.5', 'GPT5.5', 'gpt55', or '5.5' in any image generation context. GPT-5.5 is confirmed as a language/LLM model (text generation), not an image generation model. The current image generation lineup on Abacus.AI does not include GPT-5.5. Manual verification on abacus.ai still recommended when direct access is available.
+
+## 2026-12-18
+- Status: CHECK BLOCKED
+- Models seen: N/A — abacus.ai could not be fetched
+- Notes: WebFetch failed for both https://abacus.ai/help/developer-platform/route-llm/image-analysis and https://abacus.ai/foundation_models (getaddrinfo ENOTFOUND abacus.ai; host is outside the session's allowed network domains). GPT-5.5 presence UNKNOWN. abacus.ai must be added to the environment's allowed network domains, or run this check locally.
