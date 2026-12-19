@@ -549,3 +549,8 @@
 - Status: CHECK BLOCKED
 - Models seen: N/A — abacus.ai could not be fetched
 - Notes: WebFetch failed for both https://abacus.ai/help/developer-platform/route-llm/image-analysis and https://abacus.ai/foundation_models (getaddrinfo ENOTFOUND abacus.ai; host is outside the session's allowed network domains). GPT-5.5 presence UNKNOWN. abacus.ai must be added to the environment's allowed network domains, or run this check locally.
+
+## 2026-12-19
+- Status: CHECK BLOCKED
+- Models seen: N/A — abacus.ai could not be fetched
+- Notes: WebFetch failed for both https://abacus.ai/help/developer-platform/route-llm/image-analysis and https://abacus.ai/foundation_models (getaddrinfo ENOTFOUND abacus.ai; host is outside the session's allowed network domains). GPT-5.5 presence UNKNOWN. abacus.ai must be added to the environment's allowed network domains, or run this check locally.
